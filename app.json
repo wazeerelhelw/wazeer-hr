@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Wazeer HR",
+    "slug": "wazeer-hr",
+    "version": "1.0.1",
+    "icon": "./branding/icon.png",
+    "splash": { "image": "./branding/adaptive.png", "resizeMode": "contain", "backgroundColor": "#ffffff" },
+    "web": { "favicon": "./branding/favicon.png" },
+    "plugins": [
+      ["expo-build-properties", { "android": { "minSdkVersion": 24 } }],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "تحقق من موقعك عند تسجيل الحضور والانصراف في مقر العمل. Verify your work location at check-in and check-out."
+        }
+      ]
+    ],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "bundleIdentifier": "com.wazeer.hr" },
+    "android": {
+      "package": "com.wazeer.hr",
+      "versionCode": 2,
+      "adaptiveIcon": { "foregroundImage": "./branding/adaptive.png", "backgroundColor": "#ffffff" }
+    }
+  }
+}

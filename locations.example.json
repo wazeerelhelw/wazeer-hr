@@ -1,0 +1,7 @@
+{
+  "sites": {
+    "branch": {"name":"Branch","latitude":30.1,"longitude":31.3,"radius":80},
+    "hq": {"name":"Head office","latitude":30.0444,"longitude":31.2357,"radius":100}
+  },
+  "assignments": {"employee":["hq","branch"]}
+}
